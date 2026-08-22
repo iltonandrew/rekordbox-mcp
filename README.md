@@ -1,5 +1,8 @@
 # Rekordbox MCP Server
 
+[![CI](https://github.com/iltonandrew/rekordbox-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/iltonandrew/rekordbox-mcp/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 A comprehensive Model Context Protocol (MCP) server for rekordbox database management with real-time database access.
 
 > **About this fork** — maintained by [@iltonandrew](https://github.com/iltonandrew) on top of
