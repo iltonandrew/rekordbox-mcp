@@ -10,9 +10,11 @@ jobs:
         python-version: ["3.11", "3.12"]
     steps:
       - uses: actions/checkout@v4
-      - uses: astral-sh/setup-uv@v5
+      - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python-version }}
-      - run: uv sync --extra dev
-      - run: uv run ruff check rekordbox_mcp tests
-      - run: uv run pytest
+      # pip, not uv: the blowfish sdist (pyrekordbox dep) uses bzip2 zip entries,
+      # which uv's archive extractor rejects but Python's zipfile handles.
+      - run: pip install -e ".[dev]"
+      - run: ruff check rekordbox_mcp tests
+      - run: pytest
