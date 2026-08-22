@@ -2,6 +2,14 @@
 
 A comprehensive Model Context Protocol (MCP) server for rekordbox database management with real-time database access.
 
+> **About this fork** — maintained by [@iltonandrew](https://github.com/iltonandrew) on top of
+> [davehenke/rekordbox-mcp](https://github.com/davehenke/rekordbox-mcp). It carries two features
+> submitted upstream and not yet merged ([#3](https://github.com/davehenke/rekordbox-mcp/pull/3),
+> [#4](https://github.com/davehenke/rekordbox-mcp/pull/4)):
+> **My Tag read/write support** and **complete library statistics**, plus CI. All credit for the
+> original server goes to [@davehenke](https://github.com/davehenke); this fork tracks upstream
+> and will happily rebase if the PRs land.
+
 **Built using [pyrekordbox](https://github.com/dylanljones/pyrekordbox)** - This project is not affiliated with the pyrekordbox project or its maintainers.
 
 <a href="https://glama.ai/mcp/servers/@davehenke/rekordbox-mcp">

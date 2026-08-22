@@ -14,12 +14,7 @@ from pydantic import BaseModel, Field
 
 from .database import RekordboxDatabase
 from .models import (
-    Track,
-    Playlist,
     SearchOptions,
-    HistorySession,
-    HistoryTrack,
-    HistoryStats,
 )
 
 
@@ -1227,7 +1222,7 @@ async def ensure_database_connected():
             track_count = await db.get_track_count()
             playlist_count = len(await db.get_playlists())
 
-            logger.success(f"✅ Connected to rekordbox database!")
+            logger.success("✅ Connected to rekordbox database!")
             logger.info(
                 f"📊 Database contains {track_count} tracks and {playlist_count} playlists"
             )
@@ -1252,7 +1247,6 @@ def main():
     """Main entry point for the MCP server."""
     import sys
     import signal
-    import asyncio
 
     # Configure logging
     logger.remove()

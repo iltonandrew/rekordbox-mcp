@@ -5,7 +5,6 @@ Pydantic models for type-safe data handling.
 """
 
 from typing import Optional, List, Dict, Any
-from datetime import datetime
 
 from pydantic import BaseModel, Field, field_validator
 

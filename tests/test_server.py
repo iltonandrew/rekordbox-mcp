@@ -3,7 +3,6 @@
 import pytest
 from unittest.mock import AsyncMock, MagicMock, patch
 
-from rekordbox_mcp.models import Track, Playlist, SearchOptions
 
 
 # FastMCP's @mcp.tool() wraps functions as FunctionTool objects.

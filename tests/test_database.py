@@ -472,7 +472,7 @@ class TestImportTrack:
     async def test_reuses_existing_artist(self, database, mock_db, tmp_path):
         audio = tmp_path / "r.mp3"
         audio.write_bytes(b"x")
-        added = self._wire_import_mocks(mock_db)
+        self._wire_import_mocks(mock_db)
 
         existing_artist = MagicMock()
         existing_artist.ID = 999

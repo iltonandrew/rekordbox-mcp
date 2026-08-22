@@ -1,8 +1,8 @@
 """Shared test fixtures for rekordbox-mcp tests."""
 
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from datetime import datetime
-from typing import Optional, List
+from typing import Optional
 from unittest.mock import MagicMock
 
 import pytest

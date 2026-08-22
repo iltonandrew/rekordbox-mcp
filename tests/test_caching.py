@@ -1,9 +1,6 @@
 """Tests for content caching and backup deduplication."""
 
 import time
-import pytest
-from unittest.mock import MagicMock, patch
-from pathlib import Path
 
 from rekordbox_mcp.database import RekordboxDatabase
 
