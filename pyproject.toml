@@ -58,6 +58,12 @@ testpaths = ["tests"]
 line-length = 88
 target-version = "py312"
 
+[tool.ruff.lint]
+# Explicit selection (pyflakes + pycodestyle errors): newer ruff versions widened
+# the implicit defaults, which would flag hundreds of upstream lines this fork
+# deliberately keeps unchanged for easy rebasing onto upstream.
+select = ["E4", "E7", "E9", "F"]
+
 [tool.black]
 line-length = 88
 target-version = ['py312']
